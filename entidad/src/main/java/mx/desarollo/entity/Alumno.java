@@ -10,6 +10,7 @@ import java.util.Set;
 @Entity
 @Table(name = "alumno")
 public class Alumno {
+    // hola
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idalumno", nullable = false)
